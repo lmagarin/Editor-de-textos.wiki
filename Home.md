@@ -10,8 +10,8 @@ JFrame. Hay que modificar:
 * título: 
 `setTitle();`
 * botón cerrar X: `setDefaultCloseOperation(JFrame.DO_NOTHING_ON_CLOSE);`
-* añadir un BorderLayout que gestiona los componentes en cinco regiones:  BorderLayout.NORTH, BorderLayout.SOUTH, BorderLayout.EAST, BorderLayout.WEST y BorderLayout.CENTER.
- contentPane.setLayout(new BorderLayout(0, 0));
+* añadir un BorderLayout que gestiona los componentes en cinco regiones:  `BorderLayout.NORTH, BorderLayout.SOUTH, BorderLayout.EAST, BorderLayout.WEST y BorderLayout.CENTER`.
+` contentPane.setLayout(new BorderLayout(0, 0));`
 * añadir la barra de menú, los menús y sus elementos: `JMenuBar, JMenu, JMenuItem, JSeparator`.  
 * añadir JTextArea  (varias líneas). Cambio los atributos lineWrap y wrapStyleWord a true para el control de líneas/palabras. Es más elegante ;). JTextArea permite utilizar los tres métodos del portapapeles: copy/cut/paste. Esto nos lo dan hecho:
 `setTextArea(new JTextArea());`
