@@ -5,7 +5,7 @@ Permitirá:
 Buscar
 Cortar/Copiar/Pegar
 
-##  Paso 1: ventana principal o front-end
+##  Paso 1: Crear ventana principal o front-end
 JFrame. Hay que modificar:
 * título: 
 `setTitle();`
